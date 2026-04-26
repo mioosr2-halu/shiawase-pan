@@ -1,0 +1,194 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    flex-shrink: 0;
+}
+p{
+    color: dimgray;
+}
+h2{
+    color: dimgray;
+}
+
+header{
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+.header-top-bar{
+    background-color: dimgray;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 5px;
+
+}
+.header-list{
+    
+    display: flex;
+}
+.logo{
+    width: 250px;
+    height: auto;
+    padding-top: 5px;
+}
+.logo img{
+    width: 100%;
+    height: auto;
+}
+.nav{
+    flex: 1;/*横いっぱいにひろげる*/
+    
+}
+.nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    gap: 20px;
+    margin-top:52px;
+
+}
+.nav ul a{
+    color: dimgray;
+}
+
+/*ヘッダーはここまで*/
+
+/*スライドの部分*/
+.splide__slide img {
+  width: 100%;
+  height: 60vh;      /* 画面の高さの60%にする */
+  object-fit: cover; /* 画像を歪ませずに切り抜く */
+  margin-top: 100px;
+}
+/*ボタンの装飾*/
+.btn-reservation{
+    position: fixed;
+    right: 0;
+    top: 200px;
+    background-color:dimgrey;
+    padding: 25px 8px;
+    -ms-writing-mode: tb-rl;
+    writing-mode: vertical-rl;
+    background-image: linear-gradient(30deg, rgba(172, 172, 172, 1) 53%, rgba(233, 233, 233, 1));
+    border-radius: 20px 0px 0px 20px;
+    opacity: 0.8;
+}
+.btn-reservation a{
+    color: antiquewhite;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 2px;
+
+}
+.btn-reservation img{
+    width: 30px;
+    height: 30px;
+    padding-bottom:10px ;
+    color: antiquewhite;
+    /*講師は、
+    display:inline-blok;
+    paddingを使用していた*/
+}
+
+/*トップに戻るボタン*/
+.top-btn{
+    position: fixed;
+    right: 0;
+    bottom: 50px;
+
+}
+.top-btn img{
+    height: 50px;
+    width: 50px;
+}
+
+.about{
+    padding-top: 100px;
+}
+
+.about-contener{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+
+}
+.about-text{
+    text-align: center;
+    flex-shrink: 0;
+    color: dimgrey;
+    display: flex;
+  flex-direction: column;   /* 中身を縦に並べる */
+  justify-content: center;  /* 【上下中央】垂直方向の中央寄せ */
+}
+.about-text p{
+    margin-top: 30px;
+    
+}
+.menu{
+    text-align: center;
+    margin-top: 250px;
+    color:dimgray;
+}
+.menu h2{
+    padding-bottom: 30px;
+}
+.menu ul li{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.cake{
+    margin-top: 250px; ;
+    text-align: center;
+    color:dimgray;
+}
+.cake p{
+    margin-bottom: 50px;
+}
+.cake2{
+    display: flex;
+    flex-direction: column;
+}
+.cake img{
+    max-width: 100%;  
+}
+.cake2 a{
+    display: inline-block;
+    background:dimgray;      /* ボタンの色（黒系） */
+    color: #fff;           /* 文字の色（白） */
+    padding: 12px 30px;    /* ボタン内の余白（上下 左右） */
+    text-decoration: none; /* 下線を消す */
+    border-radius: 4px;    /* 角を少しだけ丸く */
+  
+  /* 真ん中に置くための設定（もし必要なら） */
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 1024px) {
+/* 1024pxまでの幅の場合に適応される */
+   
+    
+}
+@media screen and (max-width: 768px) {
+    .about-contener{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+/* 768pxまでの幅の場合に適応される */     }
+.header-list {
+        display: flex;
+        flex-direction: column; /* ロゴとナビを縦に並べる */
+        padding-top: 0;
+    }
+}
+@media screen and (max-width: 480px) {
+/* 480pxまでの幅の場合に適応される */
+    
+}

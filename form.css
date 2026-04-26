@@ -1,0 +1,145 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    flex-shrink: 0;
+}
+p{
+    color: dimgray;
+}
+h2{
+    color: dimgray;
+}
+
+header{
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+.header-top-bar{
+    background-color: dimgray;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 5px;
+
+}
+.header-list{
+    
+    display: flex;
+}
+.logo{
+    width: 250px;
+    height: auto;
+    padding-top: 5px;
+}
+.logo img{
+    width: 100%;
+    height: auto;
+}
+.nav{
+    flex: 1;/*横いっぱいにひろげる*/
+    
+}
+.nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    gap: 20px;
+    margin-top:52px;
+
+}
+.nav ul a{
+    color: dimgray;
+}
+
+    /*ヘッダーはここまで*/
+main{
+    padding-top: 150px;
+}
+    
+.cake-reservation h2{
+    text-align: center;
+    padding: 0.8em 1.2em;
+    background-color: rgba(245, 245, 245, 0.8); /* 半透明のf5f5f5 */
+    color:dimgray;
+    font-weight: bold;
+}
+
+.form{
+    padding-top: 100px;
+}
+/* フォーム全体をセンターに配置 */
+
+.reservation-container {
+  max-width: 500px;
+  margin: 0 auto; /* divを真ん中に */
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+/* 文字幅に合わせた下線 */
+h3 {
+  width: fit-content;
+  margin: 0 auto 10px; /* 自体を真ん中にしつつ下余白 */
+  border-bottom: 2px solid #d4a373;
+  padding-bottom: 5px;
+  color: #a67c52;
+}
+
+/* 各入力グループの調整 */
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input, select, textarea {
+  width: 100%; /* 親の幅いっぱいに広げる */
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #d4a373; /* フォーカス時に色を変える */
+}
+
+/* 送信ボタン */
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background-color: #d4a373;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #bc8a5f;
+}
+@media screen and (max-width: 768px) {
+    .about-contener{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+/* 768pxまでの幅の場合に適応される */     }
+}

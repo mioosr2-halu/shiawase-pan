@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="三大アレルゲン（卵・小麦・乳）を使用していないパンやケーキ。
+    家族みんなでおなじものを食べられるしあわせな時間をご提供。">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>しあわせパン|グルテンフリーパン｜神奈川県川崎市</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"><!--スライドのため-->
+    <link rel="stylesheet" href="style.css">
+</head>    
+<body>
+    <header>
+        <div class="header-top-bar">
+            <div class="header-container">
+                <div class="contact-info">
+                    <a href="tel:00000000000" class="tel">ooo-oooo-oooo</a>
+                    <span class="hours">営業時間：9:00～17:00</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-list">
+        <div class="logo">
+            <a href="index.html"><img src="images/SVG/SVG/アセット 5.svg" alt="お店のロゴ"></a>
+        </div>
+        
+        <div class="nav">
+        <nav>    
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="#about">しあわせパンとは</a></li>
+                <li><a href="#menu">メニュー</a></li>
+                <li><a href="access.html">アクセス</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+<main>
+    <!--section class="top-img"-->
+     <section class="splide" aria-label="メインビジュアル">
+  <div class="splide__track"><!--スライド写真-->
+    <ul class="splide__list">
+      <li class="splide__slide"><img src="images/23644350_m.jpg" alt=""></li>
+      <li class="splide__slide"><img src="images/yuta12-019_TP_V.jpg" alt=""></li>
+      <li class="splide__slide"><img src="images/ellycollection060_TP_V.jpg" alt=""></li>
+    </ul>
+  </div>   
+    </section>
+     <div class="btn-reservation">
+        <a href="form.html"><img src="images/cake-icon.png" alt="">予約はこちら</a>
+     </div>
+     <div class="top-btn"><a href="index.html"><img src="images/top-btn.png" alt=""></a>
+     </div>
+     <section id="about" class="about">
+        <div class="about-contener">
+        <div class="main1">
+            <img src="images/main1.png" alt="かわいいベビー">
+        </div>
+        <div class="about-text">
+            <h2>しあわせパンとは</h2>
+            <p>卵・乳・小麦不使用のパン<br>
+                みんなでいっしょのパンを食べられる<br>
+                しあわせな時間になってほしい<br>
+                そんな願いがこもった手作りパンです
+            </p>
+        </div>
+        <div class="main2">
+            <img src="images/main2.png" alt="かわいいこども">
+        </div></div>
+    </section>
+    <section id="menu" class="menu">
+        <h2>メニュー</h2>
+        <ul>
+                <li>米粉食パン ￥500＋税</li>
+                <li>玄米ブレッド ￥500＋税</li>
+                <li>ブルーベリーマフィン ￥280＋税</li>
+                <li>バナナマフィン ￥270＋税</li>
+                <li>コッペパン5個入 ￥300＋税</li>
+                <li>メロンパン ￥250＋税</li>
+                <li>あんパン ￥200＋税</li>
+            </ul>
+    </section>
+    <section class="cake">
+        <h2>ケーキ</h2>
+       <p>小麦、卵、乳不使用のしあわせケーキ<br>
+            予約は３営業日前まで承ります！
+        </p>
+        <div class="cake2"> 
+        <div class="cake-reserve"><img src="images/cake.png" alt="ケーキの写真"></div>
+        <div class="btn-reservation2"><a href="form.html">予約はこちら</a></div>
+        </div>
+
+</main>
+<footer>
+    <small>&copy;shiawasepann.com</small>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+<script>
+  new Splide('.splide', {
+    type   : 'fade',    // ふわっと切り替える（横流しなら 'loop'）
+    rewind : true,      // 最後まで行ったら先頭に戻る
+    autoplay: true,     // 自動再生
+    interval: 3000,     // 切り替え間隔（3秒）
+    arrows: false,      // 矢印を消すならfalse
+    pagination: true,   // 下のドット（点々）を出す
+  }).mount();
+</script>
+</body></html>

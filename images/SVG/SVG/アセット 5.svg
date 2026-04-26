@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 384.11 100.81">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: .25em;
+      }
+
+      .cls-2 {
+        fill: #c69c6d;
+        font-size: 36px;
+      }
+
+      .cls-2, .cls-3 {
+        font-family: VDL-PenLetter-Medium-90ms-RKSJ-H, VDL-PenLetter;
+        font-weight: 500;
+      }
+
+      .cls-3 {
+        fill: #534741;
+        font-size: 21px;
+      }
+    </style>
+    <image id="image" width="48" height="48" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADAElEQVR4AeyZb3LaMBDFtbqP2u9pZwpH4SRJT8JRQmfSfG9zH5T9YZYIxza28WI8E888JOvP7nu7khEmhoVfXwLmTuCoDLxtf67+bR+e3rY/nsH/7UOmNNAHbiGulwAIGznI5rB/lhAec8irrIAopYE+wFiEAMZ4oFOAEc9KOCtRMJQEQoCJGTr/0vhGAXXil4z07fcQ8kkA6c7HiPclNnRcKYRgDZ1fjj8TAHmMlwM86/giWPgFY3ydBGAAg2OMXDsHv2DMPjkImJN8XfxQIQcBTKobmvseTpaRrn0Sif7cZLv8I6Rrn8QY5FeXgXvpQwjgC7XkFLN+QZUN916Hry0tuEYJsqMyN0R5gBzCbwlxDagbQu2SEB5pivuQ/1C5NeRAOK6/bV4FpM3fNfi+eX1Km5cdoG5gDGJKnuzfyABRxfXO4HQZ8XQg/DIo+8bVqLF/IzdJFdNJ3QsEiCimEcRLTkm5EgRrOwiwG48SZ6IZnjJAtuzZ0K4CiHq6MuKh4YrHRz/2Y0N/S9OwZiI/ZdTNOxuXyNu9mwAib06mKCHO81+Oj0/RpxgBchFAaqcgXdqQI3HaRMlbgFwExOMaxdkUKA9zJXlsRz6mBmu0dDqlfYu82XQRgPGsP0tZs6xd7r3gJsAIi65dr2zgw10ATq7FPuxXbTYWIaCNPO03EZD0/IIzD9xEgAdxs/klwCIxV7moDIgeIeqBWpSAOnnuzwR4HMJw4okzARxP+dm3JCFnAixS9yTk0jGkUUCTkFtkBbIVPv5741Aoep6C077hFVCnACYBMgLGLC9peHJgsyL68WchJ1fIVsin/94Y24VeAkoDpZA2cuV46l1kRaObW15vioon86JvNQC+Q+0aLMDmYyzpGwdR4zgJ5VXUIZf1twGQAWTJNvYrP9WbusLsqTpagFlIelDDCQ67hNh4StHIVqjegTI3aTCwk9QeYFwfXC2gdAIByEiRlYqo7GgD9CclW6E9sqHnNakA85k0iiYmTUjW7Jeli4DSgXd98QLeAQAA//8v5IfkAAAABklEQVQDAA/6vnB8EX80AAAAAElFTkSuQmCC"/>
+  </defs>
+  <g id="_レイヤー_1-2" data-name="レイヤー 1">
+    <use transform="translate(0 18.48) scale(1.75 1.72)" xlink:href="#image"/>
+    <use transform="translate(300.26 18.48) scale(1.75 1.72)" xlink:href="#image"/>
+    <text class="cls-2" transform="translate(76.47 71.06)"><tspan x="0" y="0">しあわせパン</tspan></text>
+    <text class="cls-3" transform="translate(102.03 18.48)"><tspan class="cls-1" x="0" y="0">\</tspan><tspan x="16.25" y="0">グルテンフリ</tspan><tspan class="cls-1" x="142.25" y="0">ー</tspan><tspan x="168.5" y="0">/</tspan></text>
+  </g>
+</svg>

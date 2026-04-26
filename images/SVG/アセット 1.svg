@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 179.51 23.65">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: .25em;
+      }
+
+      .cls-2 {
+        fill: #534741;
+        font-family: VDL-PenLetter-Medium-90ms-RKSJ-H, VDL-PenLetter;
+        font-size: 21px;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+  <g id="_レイヤー_1-2" data-name="レイヤー 1">
+    <text class="cls-2" transform="translate(0 18.48)"><tspan class="cls-1" x="0" y="0">\</tspan><tspan x="16.25" y="0">グルテンフリ</tspan><tspan class="cls-1" x="142.25" y="0">ー</tspan><tspan x="168.5" y="0">/</tspan></text>
+  </g>
+</svg>
