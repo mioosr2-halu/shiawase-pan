@@ -59,7 +59,7 @@ header{
 
     /*ヘッダーはここまで*/
 main{
-    padding-top: 150px;
+    padding-top: 200px;
 }
     
 .cake-reservation h2{
@@ -142,4 +142,9 @@ input:focus {
     gap: 30px;
     align-items: center;
 /* 768pxまでの幅の場合に適応される */     }
+.header-list {
+        display: flex;
+        flex-direction: column; /* ロゴとナビを縦に並べる */
+        padding-top: 0;
+    }
 }
